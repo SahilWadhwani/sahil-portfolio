@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { AnimatePresence, motion, useReducedMotion, type Variants } from 'motion/react';
 
-type ExperienceId = 'microsoft' | 'nowfluence' | 'coditas' | 'ezconverse';
+type ExperienceId = 'microsoft' | 'nowfluence' | 'ezconverse';
 
 interface EarlierExperience {
   id: Exclude<ExperienceId, 'microsoft'>;
@@ -59,21 +59,6 @@ const earlierExperiences: EarlierExperience[] = [
       'Integrated OpenAI-assisted processing with deterministic fallbacks and supporting AWS services for reliable automated workflows.',
     ],
     technologies: ['Django', 'PostgreSQL', 'Redis', 'Celery', 'AWS ECS', 'OpenAI'],
-  },
-  {
-    id: 'coditas',
-    year: '2024',
-    period: 'Jan 2024 — Dec 2024',
-    company: 'Coditas',
-    role: 'Associate Software Developer',
-    location: 'Pune, India',
-    summary: 'Built backend services for a latency-sensitive stock trading platform, working across Go service architecture, concurrency, caching, and database performance.',
-    proof: 'Processed 10,000+ daily transactions and reduced downstream analytics query latency by 25% using PostgreSQL optimization, Redis, and Go goroutines.',
-    details: [
-      'Engineered Go and PostgreSQL backend services processing 10,000+ daily transactions and consolidated fragmented microservices into a more unified architecture.',
-      'Reduced downstream analytics query latency by 25% through PostgreSQL query optimization, Redis caching, and parallel execution with Go goroutines.',
-    ],
-    technologies: ['Go', 'PostgreSQL', 'Redis', 'Goroutines', 'REST APIs'],
   },
   {
     id: 'ezconverse',

@@ -33,13 +33,6 @@ const Qualifications = () => {
       description: 'Worked across creator search, API latency optimization, lifecycle messaging, and AWS-backed infrastructure using Django, React, Redis, Celery, Docker, OpenAI, and AWS services including ECS, SES, SNS, and S3.'
     },
     {
-      title: 'Associate Software Developer',
-      company: 'Coditas',
-      period: 'Jan 2024 - Dec 2024',
-      location: 'Pune, India',
-      description: 'Developed and maintained scalable RESTful APIs using Go (Golang) for high-performance backend services.'
-    },
-    {
       title: 'Software Development Intern (Security Engineering)',
       company: 'EzConverse Media',
       period: 'Aug 2023 - Nov 2023',
